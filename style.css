@@ -365,7 +365,11 @@ FEATURES ↓
   max-width: 1024px;
   margin: 0 auto;
 }
-
+#features .section__para {
+  text-align: center;
+  max-width: 576px;
+  margin: 0 auto;
+}
 /* 
 
 QUALITY WORK ↓
