@@ -498,8 +498,11 @@ VALUES ↓
   font-weight: bold;
   color: #243e63;
 }
-.value:nth-last-child(2),
+.value:first-child
 .value__img--wrapper {
+  background-color: #9ae6b4;
+}
+.value:last-child .value__img--wrapper {
   background-color: #feb2b2;
 }
 .value__img--wrapper {
@@ -577,11 +580,7 @@ PRICING ↓
   padding-top: 0.5rem;
   text-align: center;
   color: rgb(26 32 44);
-  box-shadow:
-    rgba (0, 0, 0, 0) 0px 0px 0px 0px,
-    rgba(0, 0, 0, 0) 0px 0px 0px 0px,
-    rgba(0, 0, 0, 0.1) 0px 1px 3px 0px,
-    rgba(0, 0, 0, 0.06) 0px 1px 2px 0px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1)
 }
 .plans {
   display: flex;
@@ -624,11 +623,11 @@ PRICING ↓
   line-height: 1.5;
   letter-spacing: 0.025em;
 }
-.plan:nth-child(odd),
+.plan:nth-child(odd)
 .plan__name,
-.plan:nth-child(odd),
+.plan:nth-child(odd)
 .plan__price,
-.plan:nth-child(odd),
+.plan:nth-child(odd)
 .plan__target {
   color: #1a202c;
 }
@@ -642,12 +641,12 @@ PRICING ↓
   border-bottom-width: 2px;
   padding: 2rem;
 }
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__middle {
   border-top: 2px solid rgb(102, 126, 234);
   border-bottom: 2px solid rgb(102, 126, 234);
 }
-.plan:nth-child(odd),
+.plan:nth-child(odd)
 .plan__duration {
   color: #a0aec0;
 }
@@ -685,21 +684,28 @@ PRICING ↓
   border-top-left-radius: 0.5rem;
   border-top-right-radius: 0.5rem;
 }
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__button {
   color: #6415ff;
   background-color: #f7fafc;
 }
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__name,
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__price,
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__target,
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__duration,
-.plan:nth-child(2),
+.plan:nth-child(2)
 .plan__feature {
+  color: #f7fafc;
+}
+.plan:nth-child(2) {
+  background: linear-gradient(135deg, #4c51bf, #667eea);
+}
+.plan:first-child .plan__stripe, .plan:first-child .plan__button {
+  background: linear-gradient(115deg, #38b2ac, #81e6d9);
   color: #f7fafc;
 }
 
@@ -880,6 +886,7 @@ footer {
   margin-top: -48px;
   display: flex;
   flex-wrap: wrap;
+  justify-content: space-between;
 }
 .footer__column {
   margin-top: 48px;
