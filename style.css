@@ -825,6 +825,11 @@ TESTIMONIALS ↓
   padding-top: 6rem;
   padding-bottom: 6rem;
 }
+.testimonials__img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
 /* 
 
 START / CALL TO ACTION ↓
@@ -1315,5 +1320,9 @@ MOBILE RESPONSIVENESS ↓
     flex-direction: column;
     align-items: center;
     text-align: center;
+  }
+  .testimonial__img {
+    height: 64px;
+    width: 64px;
   }
 }
