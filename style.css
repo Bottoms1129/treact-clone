@@ -824,15 +824,13 @@ TESTIMONIALS ↓
   padding-top: 6rem;
   padding-bottom: 6rem;
 }
-.testimonials__img {
-  width: 80px;
-  height: 80px;
-  border-radius: 50%;
-}
+
 .testimonial__img {
   width: 80px;
   height: 80px;
   border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 /* 
 
@@ -1001,7 +999,7 @@ MOBILE RESPONSIVENESS ↓
     font-size: 16px;
   }
   .testimonials__description {
-    width: calc(100% 40%);
+    width: calc(100%-40%);
   }
   .testimonials__img {
     width: 40%;
