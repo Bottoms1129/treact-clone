@@ -829,6 +829,11 @@ TESTIMONIALS ↓
   height: 80px;
   border-radius: 50%;
 }
+.testimonial__img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
 /* 
 
 START / CALL TO ACTION ↓
@@ -873,10 +878,15 @@ START / CALL TO ACTION ↓
   transition: all 300ms ease;
   cursor: pointer;
 }
+.start__button:nth-child(1) {
+  background: #f56565;
+  box-shadow: ;
+}
 .start__button:nth-child(2) {
   border: 1px solid rgb(160, 174, 192);
   transition: all 300ms ease;
 }
+
 /* 
 
 FOOTER ↓
@@ -963,6 +973,10 @@ h5 {
   margin-inline-start: 0px;
   margin-inline-end: 0px;
   unicode-bidi: isolate;
+}
+.footer__logo--img {
+  height: 32px;
+  width: 32px;
 }
 
 /* 
